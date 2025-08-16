@@ -1,0 +1,28 @@
+form {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 10px;
+    max-width: 600px;
+}
+
+label {
+    font-weight: bold;
+    text-align: right;
+}
+
+textarea {
+    height: 100px;
+}
+
+#btn-submit {
+    text-align: center;
+    grid-column: 2 / 3;
+    width: 50%;
+    background-color: #4CAF50;
+}
+
+#title {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #4CAF50;
+}

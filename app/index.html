@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <h1 id="title">Task Tracker</h1>
+    </header>
+    <main class="container">
+        <section id="task-form">
+            <h2>Create Task</h2>
+            <form id="task-form">
+                <label for="title">Task Title:</label>
+                <input type="text" name="title" placeholder="Task Title" required>
+                <label for="description">Description:</label>
+                <textarea name="description" placeholder="Task Description"></textarea>
+                <label for="status">Status:</label>
+                <select name="status">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+                <label for="priority">Priority:</label>
+                <select name="priority">
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+                <label for="due_date">Due Date:</label>
+                <input type="date" name="due_date"><br>
+                <button id="btn-submit", type="submit">Add Task</button><br>
+            </form>
+        </section>
+
+        <section id="task-list">
+            <h2>Your Tasks</h2>
+            <ul id="tasks">
+                <!-- Task items will be dynamically inserted here -->
+            </ul>
+        </section>
+    </main>
+
+    <template id="task-template">
+        <div class="task-item">
+            <div class=task-main>
+                <strong class="task-title"></strong>
+                <span class="task-meta"></span>
+            </div>
+            <div class="task-actions">
+                <button class="edit-task">Edit</button>
+                <button class="delete-task">Delete</button>
+            </div>
+        </div>
+    </template>
+
+    <footer>
+        <p>&copy; 2023 Task Tracker</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</html>
